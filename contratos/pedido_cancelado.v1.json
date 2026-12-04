@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PedidoCancelado v1 (payload)",
+  "type": "object",
+  "required": ["motivo", "cancelado_por"],
+  "properties": {
+    "motivo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cancelado_por": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

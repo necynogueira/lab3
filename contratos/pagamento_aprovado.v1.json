@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PagamentoAprovado v1 (payload)",
+  "type": "object",
+  "required": [
+    "pagamento_id",
+    "metodo",
+    "valor"
+  ],
+  "properties": {
+    "pagamento_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "metodo": {
+      "type": "string",
+      "enum": [
+        "cartao",
+        "pix",
+        "vale"
+      ]
+    },
+    "valor": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    }
+  }
+}

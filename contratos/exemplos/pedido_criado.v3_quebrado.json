@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PedidoCriado v3 (QUEBRA: renomeia valor_total, remove cliente_id, exige mesa)",
+  "type": "object",
+  "required": [
+    "restaurante_id",
+    "itens",
+    "total",
+    "mesa"
+  ],
+  "properties": {
+    "restaurante_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "itens": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object"
+      }
+    },
+    "total": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "mesa": {
+      "type": "string"
+    }
+  }
+}

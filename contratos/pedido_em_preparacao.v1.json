@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PedidoEmPreparacao v1 (payload)",
+  "type": "object",
+  "required": [
+    "restaurante_id",
+    "tempo_estimado_min"
+  ],
+  "properties": {
+    "restaurante_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "tempo_estimado_min": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

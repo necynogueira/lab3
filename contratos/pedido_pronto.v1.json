@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PedidoPronto v1 (payload)",
+  "type": "object",
+  "required": [
+    "restaurante_id"
+  ],
+  "properties": {
+    "restaurante_id": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

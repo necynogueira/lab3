@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PedidoCriado v2 (payload): adiciona canal opcional",
+  "type": "object",
+  "required": [
+    "cliente_id",
+    "restaurante_id",
+    "itens",
+    "valor_total"
+  ],
+  "properties": {
+    "cliente_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "restaurante_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "itens": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "sku",
+          "qtd",
+          "preco_unitario"
+        ],
+        "properties": {
+          "sku": {
+            "type": "string"
+          },
+          "qtd": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "preco_unitario": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "valor_total": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "canal": {
+      "type": "string",
+      "enum": [
+        "app",
+        "site",
+        "telefone"
+      ]
+    }
+  }
+}
